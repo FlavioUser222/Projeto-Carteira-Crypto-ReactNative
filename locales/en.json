@@ -1,0 +1,27 @@
+{
+  "Sua frase-secreta": "Your secret phrase",
+  "Digite a frase secreta": "Enter the secret phrase",
+  "Entrar na carteira": "Enter wallet",
+  "Anote as palavras em um lugar seguro!": "Write down the words in a safe place!",
+  "Gerar nova frase": "Generate new phrase",
+  "Carteira Crypto BTC": "Crypto Wallet BTC",
+  "Saldo": "Balance",
+  "Ver endereço CRYPTO": "See CRYPTO address",
+  "Tranferencias concluídas": "Completed transfers",
+  "Endereço e chaves": "Address and keys",
+  "Endereço": "Address",
+  "Chave Pública": "Public Key",
+  "Chave Privada": "Private Key",
+  "Sair": "Exit",
+  "Enviar QR": "Send QR",
+  "Moeda": "Currency",
+  "Idioma": "Language",
+  "Sobre": "About",
+  "Moedas Disponíveis": "Available currencies",
+  "Idiomas": "Languages",
+  "Receber / Enviar Crypto":"Receive/Send Crypto",
+  "Transferencia enviada":"Transfer send",
+  "Transferencia recebida":"Transfer received"
+
+
+}
